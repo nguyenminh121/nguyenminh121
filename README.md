@@ -7,7 +7,7 @@ Nguyễn Thiện Minh
 ---
 ## English Portfolio
 
-<details open>
+<details>
 <summary>Click to expand/collapse the English version</summary>
 
 ### About Me
