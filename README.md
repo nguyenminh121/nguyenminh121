@@ -11,7 +11,7 @@ Nguyễn Thiện Minh
 <summary>Click to expand/collapse the English version</summary>
 
 ### About Me
-I sit at the intersection of business logic and software architecture. My passion lies in transforming complex business visions into clean, scalable, and highly functional product designs. By bridging the gap between stakeholders and development teams, I ensure that product features are not only business-driven but also technically feasible.
+Hello everyone, my name is Minh. I am currently a third-year student majoring in Software Engineering at the National Economics University (NEU). I aspire to become a **Technical BA/PO/PM** , and I am passionate about transforming complex business ideas into intuitive, scalable product designs. Acting as a bridge between clients and the engineering team, I ensure that developed features are both operationally optimized and technologically feasible.
 
 ### Core Competencies & Tools
 *   **BA & PM Methodologies:** Requirement Gathering, Agile/Scrum, WBS Framework, Backlog Management, User Stories & Strict Acceptance Criteria (AC).
