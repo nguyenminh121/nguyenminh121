@@ -1,13 +1,14 @@
-# Hi there, I'm Nguyen Thien Minh
+# Hi, I'm Minh
 
 ### BA | Product Owner | Project Manager
 
 ---
-
-## 🇺🇸 English Profile
+Nguyễn Thiện Minh
+---
+## English Portfolio
 
 <details open>
-<summary>Click to expand/collapse English version</summary>
+<summary>Click to expand/collapse the English version</summary>
 
 ### About Me
 I sit at the intersection of business logic and software architecture. My passion lies in transforming complex business visions into clean, scalable, and highly functional product designs. By bridging the gap between stakeholders and development teams, I ensure that product features are not only business-driven but also technically feasible.
@@ -22,26 +23,32 @@ I sit at the intersection of business logic and software architecture. My passio
 
 #### [Welcome English](https://mywelcomeenglish.com/) — Multi-Domain EdTech Platform
 *   **Role:** Business Analyst & System Designer - Partnership
-*   **What I did:** Architected a 3-domain ecosystem (Public Web, LMS, Admin) with **Shared Authentication (SSO)**. Designed the business logic for real-time auto-enrollment triggered by automated payment webhooks, meticulously mapping out edge cases for system resilience.
+*   **What I did:** Architected a 3-domain ecosystem (Public Web, LMS, Admin) with **Shared Authentication (SSO)**. Designed the business logic tailored for all 3 primary system actors: Admins, Instructors, and Students.
 
-#### [TheSMS](https://github.com/nguyenminh121/TheSMS) — Sales Management & POS-ERP System
-*   **Role:** Product Owner / Business Analyst
-*   **What I did:** Analyzed and modeled retail POS checkout operations, multi-relationship inventory tracking, and formulated the architectural specs for **SMS Gateway APIs** to deliver real-time operational notifications to business owners.
-
-#### [Onivaco](https://onivaco.com) — Smart Multi-Tenant ERP 
+#### [Onivaco](https://onivaco.com) — B2B ERP System
 *   **Role:** Project Manager & System Analyst - Founder
 *   **What I did:** Formulated **Hybrid Database Isolation Strategies** and custom domain mapping for a multi-corporate SaaS infrastructure. Established the project foundation from scratch, organizing workspace structures and visible Work Breakdown Structures (WBS) within Jira.
+
+#### [TheSMS](https://github.com/nguyenminh121/TheSMS) — Sales Management & POS-ERP System
+*   **Role:** Product Owner / Business Analyst / Data Analyst
+*   **What I did:** Analyzed and modeled retail POS checkout operations, multi-relationship inventory tracking, and formulated the architectural specs for **SMS Gateway APIs** to deliver real-time operational notifications to business owners.
+
+### Additional Competencies & Theoretical Foundations:
+*   **DevOps:** Capable of configuring network infrastructure and setting up staging/development environments.
+*   **Framework Infrastructure Architecture:** Deep understanding of request lifecycles, module architecture, authentication mechanisms, and source code optimization for modern backend and frontend systems.
+*   **System Deployment:** Experienced in configuring Cloudflare services (Tunnels, Zero Trust, SSL), setting up Docker virtualization environments, and automating server operations from local development to production.
+
 </details>
 
 ---
 
-## 🇻🇳 Hồ Sơ Tiếng Việt
+## Hồ Sơ Tiếng Việt
 
 <details>
 <summary>Nhấn để mở rộng/thu gọn bản Tiếng Việt</summary>
 
 ### Giới Thiệu Bản Thân
-Định hướng bản thân trở thành một **Technical BA / PO / PM**, mình đam mê việc chuyển hóa các ý tưởng kinh doanh phức tạp thành thiết kế sản phẩm trực quan, có khả năng mở rộng tốt. Đóng vai trò là cầu nối giữa khách hàng và đội ngũ kỹ thuật, mình đảm bảo các tính năng phát triển vừa tối ưu về mặt vận hành, vừa khả thi về mặt công nghệ.
+Xin chào mọi người, mình là Minh. Hiện đang là sinh viên năm thứ 3 chuyên ngành Kỹ Thuật Phân Mềm tại Đại học Kinh tế Quốc dân - NEU (National Economics University). Mình định hướng bản thân trở thành một **Technical BA / PO / PM**, mình đam mê việc chuyển hóa các ý tưởng kinh doanh phức tạp thành thiết kế sản phẩm trực quan, có khả năng mở rộng tốt. Đóng vai trò là cầu nối giữa khách hàng và đội ngũ kỹ thuật, mình đảm bảo các tính năng phát triển vừa tối ưu về mặt vận hành, vừa khả thi về mặt công nghệ.
 
 ### Kỹ Năng Chuyên Môn & Công Cụ
 *   **Nghiệp vụ BA & Quản trị:** Khơi gợi yêu cầu (Requirement Gathering), Agile/Scrum, cấu trúc phân rã công việc (WBS), Quản lý Backlog, Viết User Stories & Tiêu chuẩn nghiệm thu (AC) chặt chẽ.
@@ -53,24 +60,30 @@ I sit at the intersection of business logic and software architecture. My passio
 
 #### [Welcome English](https://mywelcomeenglish.com/) — Nền tảng EdTech Kiến trúc Multi-Domain
 *   **Vai trò:** Business Analyst & System Designer - Partnership
-*   **Công việc:** Thiết kế giải pháp hệ sinh thái 3 tên miền (Public Web, LMS, Admin) sử dụng **Cơ chế xác thực tập trung (SSO)**. Xây dựng logic nghiệp vụ tự động ghi nhận học viên dựa trên dữ liệu Webhook thanh toán theo thời gian thực và bóc tách các trường hợp biên phát sinh.
-
-#### [TheSMS](https://github.com/nguyenminh121/TheSMS) — Hệ Thống Quản Lý Bán Hàng POS-ERP
-*   **Vai trò:** Product Owner / Business Analyst
-*   **Công việc:** Phân tích và mô hình hóa luồng thanh toán tại quầy (POS), quản lý vòng đời hàng hóa kho bãi, đồng thời thiết lập đặc tả API tích hợp hệ thống SMS Gateway gửi thông báo doanh thu tự động cho nhà quản lý.
+*   **Công việc:** Thiết kế giải pháp hệ sinh thái 3 tên miền (Public Web, LMS, Admin) sử dụng **Cơ chế xác thực tập trung (SSO)**. Xây dựng logic nghiệp vụ dành cho cả 3 Actor chính là Admin, Instructors và Students trong hệ thống.
 
 #### [Onivaco](https://onivaco.com) — Hệ Thống ERP phục vụ B2B
 *   **Vai trò:** Project Manager & System Analyst - Founder
 *   **Công việc:** Thiết lập cấu trúc hạ tầng cô lập Database hỗn hợp (Hybrid Database Isolation) và điều hướng tên miền động cho mô hình phân phối SaaS. Khởi tạo dự án từ con số 0, thiết lập không gian làm việc và bảng phân rã công việc (WBS) chuẩn chỉnh trên Jira.
+
+#### [TheSMS](https://github.com/nguyenminh121/TheSMS) — Hệ Thống Quản Lý Bán Hàng POS-ERP
+*   **Vai trò:** Product Owner / Business Analyst / Data Analyst
+*   **Công việc:** Phân tích và mô hình hóa luồng thanh toán tại quầy (POS), quản lý vòng đời hàng hóa kho bãi, đồng thời thiết lập đặc tả API tích hợp hệ thống SMS Gateway gửi thông báo doanh thu tự động cho nhà quản lý.
+
+### Ngoài ra mình còn có khả năng làm việc và nền tảng kiến thức về:
+*   **DevOps:** Có năng lực cấu hình hạ tầng mạng và thiết lập môi trường phát triển.
+*   **Cấu trúc hạ tầng Framework:** Hiểu sâu về vòng đời Request, kiến trúc Module, cơ chế xác thực và cách tổ chức mã nguồn tối ưu của các hệ thống Backend/Frontend hiện đại.
+*   **Triển khai hệ thống (Deploy):** Có kinh nghiệm cấu hình dịch vụ Cloudflare (Tunnels, Zero Trust, SSL), thiết lập môi trường ảo hóa Docker và tự động hóa vận hành server từ môi trường local lên production.
+
 </details>
 
 ---
 
-### Contact With Me / Liên Hệ Với Mình
-*   **Portfolio:** [ngminh.io.vn](https://ngminh.io.vn)
-*   **LinkedIn:** [linkedin.com/in/ngminh121](https://linkedin.com/in/ngminh121)
-*   **Email:** [ngthminh121@gmail.com](mailto:ngthminh121@gmail.com)
-*   **Phone:** 0393877568
+### Liên Hệ Với Mình / Contact With Me
+*   **Danh mục dự án (Portfolio):** [ngminh.io.vn](https://ngminh.io.vn)
+*   **Mạng xã hội nghề nghiệp (LinkedIn):** [linkedin.com/in/ngminh121](https://linkedin.com/in/ngminh121)
+*   **Thư điện tử (Email):** [ngthminh121@gmail.com](mailto:ngthminh121@gmail.com)
+*   **Số điện thoại:** 0393877568
 
 ---
-<p align="center"><i>"The best way to predict the future is to design it."</i></p>
+<p align="center"><i>“No matter how difficult life gets, always stay true to your own values and beliefs”</i></p>
