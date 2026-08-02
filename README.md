@@ -80,10 +80,10 @@ Xin chào mọi người, mình là Minh. Hiện đang là sinh viên năm thứ
 ---
 
 ### Liên Hệ Với Mình / Contact With Me
-*   **Danh mục dự án (Portfolio):** [ngminh.io.vn](https://ngminh.io.vn)
-*   **Mạng xã hội nghề nghiệp (LinkedIn):** [linkedin.com/in/ngminh121](https://linkedin.com/in/ngminh121)
-*   **Thư điện tử (Email):** [ngthminh121@gmail.com](mailto:ngthminh121@gmail.com)
-*   **Số điện thoại:** 0393877568
+*   **Portfolio - Business Site:** [ngminh.io.vn](https://ngminh.io.vn)
+*   **LinkedIn:** [linkedin.com/in/ngminh121](https://linkedin.com/in/ngminh121)
+*   **Email:** [ngthminh121@gmail.com](mailto:ngthminh121@gmail.com)
+*   **Phone: ** 0393877568
 
 ---
 <p align="center"><i>“No matter how difficult life gets, always stay true to your own values and beliefs”</i></p>
